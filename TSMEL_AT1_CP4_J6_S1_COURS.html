@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TSMEL AT1 CP4 J6 S1 — Méthode 8D Approfondie</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Arial, sans-serif; font-size: 11pt; color: #1A1A1A; background: #fff; padding: 20px; }
+  header { border: 3px solid #1A3A5C; border-radius: 8px; padding: 16px 20px; margin-bottom: 24px; }
+  header .titre-principal { font-size: 17pt; font-weight: bold; color: #1A3A5C; }
+  header .sous-titre { font-size: 12pt; color: #4A90A4; margin-top: 4px; }
+  header .meta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; font-size: 9.5pt; color: #555; }
+  header .meta span { background: none; border: 1px solid #B8B8B8; border-radius: 4px; padding: 2px 8px; }
+
+  h2 { font-size: 13pt; color: #1A3A5C; border-bottom: 2px solid #4A90A4; padding-bottom: 4px; margin: 22px 0 10px; }
+  h3 { font-size: 11.5pt; color: #4A90A4; margin: 14px 0 6px; }
+
+  .objectifs { border: 2px solid #F5A623; border-radius: 6px; padding: 12px 16px; margin-bottom: 20px; }
+  .objectifs h2 { color: #F5A623; border-bottom: 1px solid #F5A623; }
+  .objectifs ul { margin-top: 8px; padding-left: 20px; }
+  .objectifs li { margin-bottom: 4px; }
+
+  .encadre { border: 2px solid #1A3A5C; border-radius: 6px; padding: 12px 16px; margin: 12px 0; }
+  .encadre-bleu { border-color: #4A90A4; }
+  .encadre-orange { border-color: #F5A623; }
+  .encadre-gris { border: 1px solid #B8B8B8; border-radius: 6px; padding: 10px 14px; margin: 8px 0; }
+
+  .d-card { border: 2px solid #1A3A5C; border-radius: 8px; padding: 12px 16px; margin: 10px 0; page-break-inside: avoid; }
+  .d-card .d-header { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+  .d-badge { background: none; border: 2px solid #1A3A5C; border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 13pt; color: #1A3A5C; flex-shrink: 0; }
+  .d-titre { font-weight: bold; font-size: 11.5pt; color: #1A3A5C; }
+  .d-question { font-style: italic; color: #555; font-size: 10pt; margin-bottom: 6px; }
+  .d-contenu ul { padding-left: 18px; }
+  .d-contenu li { margin-bottom: 3px; font-size: 10.5pt; }
+  .d-kpi { border: 1px solid #F5A623; border-radius: 4px; padding: 5px 10px; margin-top: 8px; font-size: 10pt; }
+  .d-kpi span { color: #F5A623; font-weight: bold; }
+
+  .distinction { display: flex; gap: 12px; margin: 10px 0; }
+  .distinction .col { flex: 1; border: 1px solid #B8B8B8; border-radius: 6px; padding: 10px; }
+  .distinction .col h4 { font-size: 10.5pt; color: #1A3A5C; margin-bottom: 6px; }
+
+  .points-cles { border: 2px solid #1A3A5C; border-radius: 6px; padding: 12px 16px; margin: 20px 0; background: none; }
+  .points-cles h3 { color: #1A3A5C; margin-bottom: 8px; }
+  .points-cles ul { padding-left: 20px; }
+  .points-cles li { margin-bottom: 4px; font-size: 10.5pt; }
+
+  .lexique table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 10pt; }
+  .lexique th { background: none; border: 1px solid #4A90A4; color: #1A3A5C; padding: 6px 10px; text-align: left; }
+  .lexique td { border: 1px solid #B8B8B8; padding: 6px 10px; vertical-align: top; }
+  .lexique tr:nth-child(even) td { background: none; }
+
+  .timeline { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0; }
+  .timeline-step { border: 1px solid #4A90A4; border-radius: 4px; padding: 4px 10px; font-size: 9.5pt; color: #1A3A5C; }
+  .timeline-step.active { border-color: #F5A623; font-weight: bold; }
+
+  .attention { border-left: 4px solid #F5A623; padding: 8px 12px; margin: 10px 0; font-size: 10.5pt; }
+  .attention strong { color: #F5A623; }
+
+  footer { margin-top: 30px; border-top: 1px solid #B8B8B8; padding-top: 10px; font-size: 9pt; color: #888; display: flex; justify-content: space-between; }
+
+  @media print {
+    body { padding: 10px; font-size: 10pt; }
+    .d-card { page-break-inside: avoid; }
+    header { page-break-after: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="titre-principal">📋 Méthode 8D — Approche approfondie</div>
+  <div class="sous-titre">Résolution structurée de problèmes complexes en logistique</div>
+  <div class="meta">
+    <span>TSMEL AT1 — CP4</span>
+    <span>Jour 6 — Séance 1 (Matin)</span>
+    <span>Formateur : GORECKI Sylvain</span>
+    <span>Apprenants : Evan / Steven</span>
+    <span>Durée : 3h30</span>
+  </div>
+</header>
+
+<!-- OBJECTIFS -->
+<section class="objectifs">
+  <h2>🎯 Objectifs de la séance</h2>
+  <ul>
+    <li>Maîtriser les 8 étapes de la méthode 8D et leurs exigences de fond</li>
+    <li>Appliquer les 8D sur un cas complexe de rupture de chaîne du froid (TropikLog)</li>
+    <li>Rédiger un rapport 8D complet et documenté, intégrant un KPI chiffré en D6</li>
+    <li>Évaluer un rapport 8D avec une grille critériée</li>
+  </ul>
+</section>
+
+<!-- INTRODUCTION -->
+<h2>1. Pourquoi la méthode 8D ?</h2>
+<div class="encadre encadre-bleu">
+  <p>La méthode <strong>8D (8 Disciplines)</strong> est un outil de résolution de problèmes structurée. Elle permet :</p>
+  <ul style="padding-left:18px; margin-top:8px;">
+    <li>De <strong>ne pas confondre symptôme et cause racine</strong></li>
+    <li>D'agir vite (actions immédiates) tout en traitant le problème en profondeur</li>
+    <li>De <strong>capitaliser</strong> : ce qui a été résolu ne doit pas se reproduire</li>
+    <li>De travailler en <strong>équipe pluridisciplinaire</strong></li>
+  </ul>
+</div>
+
+<div class="encadre-gris">
+  <strong>Contexte TropikLog :</strong> Entreprise logistique frigorifique basée à La Réunion. Elle gère la réception, le stockage et la distribution de produits alimentaires sous température dirigée. Chaque incident chaîne du froid peut avoir des conséquences sanitaires, financières et réglementaires majeures.
+</div>
+
+<!-- RAPPEL RAPIDE -->
+<h2>2. Les 8 étapes en un coup d'œil</h2>
+<div class="timeline">
+  <div class="timeline-step">D1 — Équipe</div>
+  <div class="timeline-step">D2 — Problème</div>
+  <div class="timeline-step">D3 — Actions immédiates</div>
+  <div class="timeline-step">D4 — Causes racines</div>
+  <div class="timeline-step">D5 — Actions correctives</div>
+  <div class="timeline-step">D6 — Validation</div>
+  <div class="timeline-step">D7 — Prévention</div>
+  <div class="timeline-step">D8 — Clôture</div>
+</div>
+
+<!-- D1 à D4 -->
+<h2>3. D1 à D4 — Comprendre et analyser</h2>
+
+<div class="d-card">
+  <div class="d-header">
+    <div class="d-badge">D1</div>
+    <div class="d-titre">Constitution de l'équipe pluridisciplinaire</div>
+  </div>
+  <div class="d-question">« Qui a les compétences nécessaires pour résoudre ce problème ? »</div>
+  <div class="d-contenu">
+    <ul>
+      <li>Constituer une équipe avec des <strong>compétences complémentaires</strong> : technique, qualité, exploitation, management</li>
+      <li>Désigner un <strong>pilote 8D</strong> (responsable du suivi et de la rédaction)</li>
+      <li>Inclure les personnes directement impliquées dans le problème</li>
+      <li>Définir les rôles : animateur, secrétaire, expert technique, chronométreur</li>
+    </ul>
+    <div class="d-kpi"><span>⚠ Exigence :</span> L'équipe doit être nommée avec le rôle de chacun. Un seul nominatif ne suffit pas.</div>
+  </div>
+</div>
+
+<div class="d-card">
+  <div class="d-header">
+    <div class="d-badge">D2</div>
+    <div class="d-titre">Description quantifiée du problème</div>
+  </div>
+  <div class="d-question">« Quel est le problème exact, mesuré, daté et localisé ? »</div>
+  <div class="d-contenu">
+    <ul>
+      <li>Utiliser la méthode <strong>QQOQCCP</strong> (Qui, Quoi, Où, Quand, Comment, Combien, Pourquoi)</li>
+      <li>Exprimer l'écart constaté : <em>« la température est montée à +12°C au lieu de 0°C à +4°C »</em></li>
+      <li>Quantifier : nombre de palettes affectées, durée de l'anomalie, volume en €</li>
+      <li>Ne pas écrire la cause dans D2 — uniquement <strong>les faits observables</strong></li>
+    </ul>
+    <div class="d-kpi"><span>⚠ Exigence :</span> D2 doit contenir au moins 1 donnée chiffrée (température, quantité, durée, coût estimé).</div>
+  </div>
+</div>
+
+<div class="d-card">
+  <div class="d-header">
+    <div class="d-badge">D3</div>
+    <div class="d-titre">Actions immédiates (containment actions)</div>
+  </div>
+  <div class="d-question">« Comment protéger le client et limiter les dommages maintenant ? »</div>
+  <div class="d-contenu">
+    <ul>
+      <li>Actions <strong>rapides</strong> pour stopper la propagation du problème</li>
+      <li>Exemples : isoler les produits douteux, informer le client, bloquer les livraisons concernées</li>
+      <li>D3 <strong>ne règle pas la cause</strong> — c'est un pansement d'urgence</li>
+      <li>Doit être tracé avec date, responsable et résultat attendu</li>
+    </ul>
+  </div>
+</div>
+
+<div class="d-card">
+  <div class="d-header">
+    <div class="d-badge">D4</div>
+    <div class="d-titre">Identification des causes racines — 5 Pourquoi</div>
+  </div>
+  <div class="d-question">« Quelle est la vraie cause, pas le symptôme ? »</div>
+  <div class="d-contenu">
+    <ul>
+      <li>Utiliser la méthode des <strong>5 Pourquoi</strong> : poser "Pourquoi ?" 5 fois de suite sur la réponse précédente</li>
+      <li>Ne pas s'arrêter au premier niveau (ex. : la chambre froide est tombée en panne → pourquoi ?)</li>
+      <li>La cause racine est celle sur laquelle une action corrective durable est possible</li>
+      <li>Compléter avec un <strong>diagramme Ishikawa</strong> si plusieurs familles de causes (5M)</li>
+    </ul>
+    <div class="encadre-gris" style="margin-top:8px;">
+      <strong>Exemple 5 Pourquoi (cas chaîne du froid) :</strong><br>
+      P1 : Pourquoi la température a-t-elle dépassé +4°C ? → La chambre froide s'est arrêtée.<br>
+      P2 : Pourquoi s'est-elle arrêtée ? → Le compresseur a lâché.<br>
+      P3 : Pourquoi le compresseur a-t-il lâché ? → La maintenance préventive n'avait pas été faite.<br>
+      P4 : Pourquoi la maintenance n'a-t-elle pas été faite ? → Le bon de maintenance était en attente de validation.<br>
+      P5 : Pourquoi était-il en attente ? → Aucun délai maximum de validation n'était défini dans la procédure.<br>
+      <strong>→ Cause racine : absence de délai de validation dans la procédure de maintenance.</strong>
+    </div>
+    <div class="d-kpi"><span>⚠ Exigence :</span> D4 doit aller jusqu'à une cause sur laquelle une action corrective systémique est possible.</div>
+  </div>
+</div>
+
+<div class="distinction">
+  <div class="col">
+    <h4>🔴 D3 — Action IMMÉDIATE</h4>
+    <p style="font-size:10pt;">Traiter l'urgence. Protéger le client. Ne pas attendre l'analyse complète.</p>
+    <p style="font-size:10pt; margin-top:6px;"><em>Ex : bloquer les palettes suspectes</em></p>
+  </div>
+  <div class="col">
+    <h4>🟠 D4 → D5 — Action CORRECTIVE</h4>
+    <p style="font-size:10pt;">Traiter la cause racine identifiée en D4. Action durable qui règle le fond du problème.</p>
+    <p style="font-size:10pt; margin-top:6px;"><em>Ex : réviser la procédure de maintenance</em></p>
+  </div>
+</div>
+
+<!-- D5 à D8 -->
+<h2>4. D5 à D8 — Corriger, valider et capitaliser</h2>
+
+<div class="d-card">
+  <div class="d-header">
+    <div class="d-badge">D5</div>
+    <div class="d-titre">Choix et mise en œuvre des actions correctives</div>
+  </div>
+  <div class="d-question">« Quelle action va supprimer la cause racine de façon durable ? »</div>
+  <div class="d-contenu">
+    <ul>
+      <li>Pour chaque cause racine identifiée en D4, définir <strong>une action corrective</strong> avec : responsable, délai, ressources</li>
+      <li>Les actions correctives s'adressent à la cause, pas au symptôme</li>
+      <li>Elles doivent être <strong>réalistes, planifiées, mesurables</strong></li>
+      <li>Lien avec le PACP (Plan d'Actions Correctives et Préventives) — vu en J3</li>
+    </ul>
+  </div>
+</div>
+
+<div class="d-card">
+  <div class="d-header">
+    <div class="d-badge">D6</div>
+    <div class="d-titre">Validation de l'efficacité des actions correctives</div>
+  </div>
+  <div class="d-question">« Comment sait-on que l'action a vraiment fonctionné ? »</div>
+  <div class="d-contenu">
+    <ul>
+      <li>Définir <strong>un ou plusieurs KPI mesurables</strong> avant et après l'action</li>
+      <li>Observer sur une période définie (ex. : 30 jours après la mise en place)</li>
+      <li>Comparer : valeur cible atteinte ? Écart résiduel acceptable ?</li>
+    </ul>
+    <div class="d-kpi">
+      <span>⚠ Exigence obligatoire en J6 :</span> D6 doit inclure <strong>au moins 1 KPI chiffré</strong> avec valeur avant/après.<br>
+      Ex : Taux de service avant action = 78% → après action = 95% ✅ | OTD avant = 82% → après = 96% ✅
+    </div>
+    <div class="attention" style="margin-top:8px;"><strong>À ne pas confondre D5/D6 :</strong> D5 = ce qu'on fait | D6 = comment on vérifie que ça a marché.</div>
+  </div>
+</div>
+
+<div class="d-card">
+  <div class="d-header">
+    <div class="d-badge">D7</div>
+    <div class="d-titre">Prévention de la récurrence</div>
+  </div>
+  <div class="d-question">« Comment s'assurer que ce problème ne se produira plus jamais ? »</div>
+  <div class="d-contenu">
+    <ul>
+      <li>Modifier les <strong>procédures, instructions, plans de maintenance, formations</strong></li>
+      <li>Mettre à jour les documents qualité (procédures, check-lists, FMEA/AMDEC)</li>
+      <li>Prévoir les conditions où un problème similaire pourrait survenir ailleurs et les anticiper</li>
+      <li>Différence avec D5 : D5 = correction ciblée sur la cause identifiée | D7 = <strong>systématisation</strong> pour éviter tout problème de même nature</li>
+    </ul>
+  </div>
+</div>
+
+<div class="d-card">
+  <div class="d-header">
+    <div class="d-badge">D8</div>
+    <div class="d-titre">Clôture et reconnaissance de l'équipe</div>
+  </div>
+  <div class="d-question">« Le problème est-il définitivement résolu ? L'équipe est-elle reconnue ? »</div>
+  <div class="d-contenu">
+    <ul>
+      <li>Rédiger une <strong>synthèse du rapport 8D</strong> : problème initial → actions → résultats → capitalisation</li>
+      <li>Valider la clôture avec la direction et/ou le client</li>
+      <li>Reconnaître la contribution de chaque membre de l'équipe</li>
+      <li>Archiver le rapport 8D dans la base de capitalisation qualité</li>
+    </ul>
+  </div>
+</div>
+
+<!-- LIEN H&S -->
+<h2>5. Points Hygiène &amp; Sécurité — Chaîne du froid</h2>
+<div class="encadre encadre-orange">
+  <p>Dans le cas TropikLog, plusieurs règles H&amp;S sont à identifier et documenter :</p>
+  <ul style="padding-left:18px; margin-top:8px;">
+    <li><strong>Température réglementaire :</strong> produits frais 0°C à +4°C ; surgelés ≤ −18°C (règlement CE 853/2004)</li>
+    <li><strong>Traçabilité obligatoire :</strong> enregistrement continu des températures (sondes + logiciel)</li>
+    <li><strong>EPI :</strong> veste thermique, gants isolants obligatoires en chambre froide négative</li>
+    <li><strong>Procédure alerte :</strong> tout dépassement de seuil doit être signalé immédiatement au responsable qualité</li>
+  </ul>
+</div>
+
+<!-- POINTS CLÉS -->
+<div class="points-cles">
+  <h3>⭐ Points clés à retenir</h3>
+  <ul>
+    <li><strong>8D ≠ liste de tâches</strong> — chaque D a une exigence précise de fond</li>
+    <li><strong>D3 ≠ D5</strong> : action immédiate (symptôme) ≠ action corrective (cause racine)</li>
+    <li><strong>D5 ≠ D7</strong> : corriger la cause identifiée ≠ systématiser pour éviter toute récurrence</li>
+    <li><strong>D6 exige un KPI chiffré</strong> : sans mesure, l'efficacité ne peut pas être validée</li>
+    <li><strong>D4 doit aller jusqu'à la cause systémique</strong> : process, procédure, formation, management</li>
+    <li>Le rapport 8D est un <strong>document qualité officiel</strong> — rédaction rigoureuse requise</li>
+  </ul>
+</div>
+
+<!-- LEXIQUE -->
+<h2>6. Lexique clé</h2>
+<div class="lexique">
+  <table>
+    <tr><th>Terme</th><th>Définition</th></tr>
+    <tr><td><strong>Cause racine</strong></td><td>Origine profonde et systémique du problème — pas le symptôme visible</td></tr>
+    <tr><td><strong>Containment action</strong></td><td>Action immédiate pour stopper la propagation (D3)</td></tr>
+    <tr><td><strong>KPI</strong></td><td>Key Performance Indicator — indicateur chiffré de performance (ex. taux de service, OTD)</td></tr>
+    <tr><td><strong>OTD</strong></td><td>On Time Delivery — taux de livraison à temps</td></tr>
+    <tr><td><strong>Taux de service</strong></td><td>% de commandes livrées en quantité, délai et qualité conformes</td></tr>
+    <tr><td><strong>5 Pourquoi</strong></td><td>Méthode d'analyse par questionnement itératif pour remonter à la cause racine</td></tr>
+    <tr><td><strong>PACP</strong></td><td>Plan d'Actions Correctives et Préventives — document de suivi des actions 8D</td></tr>
+    <tr><td><strong>Chaîne du froid</strong></td><td>Ensemble des maillons logistiques maintenant une température contrôlée de A à Z</td></tr>
+  </table>
+</div>
+
+<footer>
+  <span>TSMEL AT1 — CP4 — J6 S1 | GORECKI Sylvain — Success Formation La Réunion</span>
+  <span>Document formateur — Ne pas diffuser hors formation</span>
+</footer>
+
+</body>
+</html>
